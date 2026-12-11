@@ -1,0 +1,5 @@
+__pycache__/
+data/ecomonitor.db
+data/audio/*
+data/images/*/*
+.env
